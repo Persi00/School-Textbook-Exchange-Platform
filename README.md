@@ -137,7 +137,7 @@ This avoids the security surface area and performance overhead of a general-purp
 | Session store | Redis |
 | Process manager | PM2 (cluster mode, round-robin) |
 | Reverse proxy | Nginx |
-| OS | Linux |
+| OS | Linux, Ubuntu |
 
 ---
 
