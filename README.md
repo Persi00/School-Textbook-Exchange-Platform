@@ -3,7 +3,7 @@
 A full-stack web platform managing the annual second-hand textbook exchange at [V Liceum Ogólnokształcące in Kraków](https://www.v-lo.krakow.pl/a/gielda-podrecznikow), one of Poland's top high schools. Graduating students sell textbooks to incoming year groups through a multi-stage, school-organized marketplace.
 
 > The system handled hundreds of real users over multiple annual editions and is officially referenced on the school's website.  
-> Live domain (currently offline due to server replacement): `gielda.v-lo.krakow.pl`
+> Live domain: `gielda.v-lo.krakow.pl`
 
 ---
 
